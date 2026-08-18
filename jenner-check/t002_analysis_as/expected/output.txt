@@ -1,0 +1,49 @@
+                     Research Question: What are the top 3 DeveloperType among StackOverflow Users?
+                              Rationale: This helps explain the developers in most demand
+
+
+  Obs  DeveloperType  COUNT   PERCENT
+-----  -------------  -----  --------
+    1  NA                 7   28.0000
+    2  Web developer      7   28.0000
+    3  Other              2    8.0000
+
+... 9 more observations (showing 3 of 12)
+
+
+Web Developer is the common developertype being seen across the industry
+Further we can see that Graphics Designer is the least common across the industry
+                 Research Question: Which country are the maximumnumber of stack overflow users from ?
+                 Rationale: This should help identify the users from the countries that have surveyed.
+
+
+  Obs         Country  COUNT   PERCENT
+-----  --------------  -----  --------
+    1  United States       7   28.0000
+    2  United Kingdom      6   24.0000
+    3  Switzerland         1    4.0000
+    4  Poland              1    4.0000
+    5  New Zealand         1    4.0000
+
+... 9 more observations (showing 5 of 14)
+
+
+US has the maximum number of respondents followed by UK.
+Data is a subset [3000] of 64000.
+               Research Question: How many users have Bachelors,Masters and Doctoral as FormalEducation ?
+                 Rationale: This should help identify the users who have completed 4+ years of college.
+
+
+  Obs                                                    FormalEducation  COUNT   PERCENT
+-----  -----------------------------------------------------------------  -----  --------
+    1  Some college/university study without earning a bachelor's degree      2    8.0000
+    2  Secondary school                                                       4   16.0000
+    3  Professional degree                                                    1    4.0000
+    4  Primary/elementary school                                              1    4.0000
+    5  Master's degree                                                        5   20.0000
+    6  Doctoral degree                                                        2    8.0000
+    7  Bachelor's degree                                                     10   40.0000
+
+
+There are 1359 users with Bachelors degree followed by 560 Masters and 70 Doctorates.
+Data is a subset [3000] of 64000.

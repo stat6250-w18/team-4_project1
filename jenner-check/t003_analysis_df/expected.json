@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T22:02:00Z",
+  "_captured_run_id": "r_f1b61534f2e84e64811e693db235c506",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 1 observations printed, 3 variables",
+    "NOTE: PROC PRINT completed: 2 observations printed, 3 variables",
+    "NOTE: Option TITLE changed to Research Question: What are the top 1 Major who contribute in the survey?."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

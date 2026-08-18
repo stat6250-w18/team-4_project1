@@ -1,0 +1,41 @@
+                       Research Question: What are the top 1 Major who contribute in the survey?
+                 Rationale: This helps to know what are the most majors which are among in this survey.
+
+
+  Obs                            MajorUndergrad  COUNT   PERCENT
+-----  ----------------------------------------  -----  --------
+    1  Computer science or software engineering     12   48.0000
+
+... 6 more observations (showing 1 of 7)
+
+
+Math and statistic is the most common majors in the survey
+Na should be eliminated.
+                         Research Question: Which top 1 are the surveyers want work language ?
+        Rationale: This should help identify the people who contribute into the survey most want work language.
+
+
+  Obs  HaveworkedLanguage  COUNT   PERCENT
+-----  ------------------  -----  --------
+    1  NA                      5   20.0000
+    2  Assembly; C; C++        1    4.0000
+
+... 19 more observations (showing 2 of 21)
+
+
+Sql and Java is the most work language.
+There should be lots types of languages in the survey.
+                    Research Question: How much salary do people get who contribute into the survey?
+                         Rationale: This should help identify the people who have high salary.
+
+
+  Obs  Salary  COUNT   PERCENT
+-----  ------  -----  --------
+    1   82500      1   33.3333
+    2  100764      1   33.3333
+
+... 1 more observations (showing 2 of 3)
+
+
+The highest salary who get into is 195000.
+There are so many NA values.

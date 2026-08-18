@@ -1,0 +1,102 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT YearsProgram_bins defined (4 ranges).
+NOTE: FORMAT Percent_Eligible_FRPM_K12_bins defined (5 ranges).
+NOTE: DATA StackO_raw
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote StackO_raw (25 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=StackO_raw
+
+NOTE: Read 25 rows from StackO_raw.
+NOTE: Wrote _null_ (25 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA StackO_analytic_file
+
+
+NOTE: Read 25 rows from StackO_raw.
+NOTE: Wrote StackO_analytic_file (25 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset FreqVCTCount has 5 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqVCTCount
+
+NOTE: Read 5 rows from FreqVCTCount.
+NOTE: Wrote FreqVCTCount_Desc (5 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqPROFCount has 4 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqPROFCount
+
+NOTE: Read 4 rows from FreqPROFCount.
+NOTE: Wrote FreqPROFCount_Desc (4 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqPYCount has 13 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqPYCount
+
+NOTE: Read 13 rows from FreqPYCount.
+NOTE: Wrote FreqPYCount_Desc (13 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqDevCount has 12 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqDevCount
+
+NOTE: Read 12 rows from FreqDevCount.
+NOTE: Wrote FreqDevCount_Desc (12 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqCountryCount has 14 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqCountryCount
+
+NOTE: Read 14 rows from FreqCountryCount.
+NOTE: Wrote FreqCountryCount_Desc (14 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqFeCount has 7 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqFeCount
+
+NOTE: Read 7 rows from FreqFeCount.
+NOTE: Wrote FreqFeCount_Desc (7 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqMajCount has 7 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqMajCount
+
+NOTE: Read 7 rows from FreqMajCount.
+NOTE: Wrote FreqMajCount_Desc (7 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqWanCount has 21 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqWanCount
+
+NOTE: Read 21 rows from FreqWanCount.
+NOTE: Wrote FreqWanCount_Desc (21 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqsalaryCount has 3 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqsalaryCount
+
+NOTE: Read 3 rows from FreqsalaryCount.
+NOTE: Wrote FreqsalaryCount_Desc (3 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=FreqVCTCount_Desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

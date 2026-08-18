@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T22:02:00Z",
+  "_captured_run_id": "r_100f20c409b746f39723dcc701107573",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 3 observations printed, 3 variables",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables",
+    "NOTE: PROC PRINT completed: 7 observations printed, 3 variables",
+    "NOTE: Option TITLE changed to Research Question: What are the top 3 DeveloperType among StackOverflow Users?."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,46 @@
+          Research Question: What are the 5 most popular version control tools among the Stack Overflow users?
+Rationale: This should help identify the most important/in-demand version control tools that programmers make use of and that new programmers should know in order to succeed in their field.
+
+
+  Obs          VersionControl  COUNT   PERCENT
+-----  ----------------------  -----  --------
+    1  Git                        13   52.0000
+    2  NA                          9   36.0000
+    3  Mercurial                   1    4.0000
+    4  Team Foundation Server      1    4.0000
+    5  Zip file back-ups           1    4.0000
+
+
+Based on the below output, 5 version control tools have been identified, out of which "git" is used the most.
+However, this is perhaps only a randomly selected sample of 3000 respondents out of 64000.
+                       Research Question: Which professionals contribute more on Stack Overflow?
+Rationale: This would help to understand the popularity of Stack Overflow among different professionals. And this information would help stack overflow to know their audience in order to provide relevent advertisements to them.
+
+
+  Obs                                          Professional  COUNT   PERCENT
+-----  ----------------------------------------------------  -----  --------
+    1  Professional developer                                   18   72.0000
+    2  Professional non-developer who sometimes writes code      3   12.0000
+    3  Student                                                   3   12.0000
+    4  Used to be a professional developer                       1    4.0000
+
+
+Based on the below output, profesional developers tops the list, followed by others.
+Moreover, there are a lot of "NA" values, which hinders the results of the analysis. And makes it difficult to take right business decisions.
+          Research Question: What are the top 5 ranges of years of programming experience for the respondents?
+Rationale: This would help stack Overflow to know what is the experience level of its audience. The result will help in posting relevent job opportunities to the right audience.
+
+
+  Obs      YearsProgram  COUNT   PERCENT
+-----  ----------------  -----  --------
+    1  20 or more years      6   24.0000
+    2  13 to 14 years        3   12.0000
+    3  9 to 10 years         3   12.0000
+    4  10 to 11 years        2    8.0000
+    5  12 to 13 years        2    8.0000
+
+... 8 more observations (showing 5 of 13)
+
+
+Based on the below output, professionals with more than 20 years of experience contribute the most on stack overflow.
+However, the dataset represents only a small sample of the original data. So results cannot be generalised 100% onto the whole data.
