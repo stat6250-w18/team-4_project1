@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_sb",
+  "source_file": "STAT6250-01_w18-team-4_project1_data_analysis_by_SB.sas",
+  "source_blob_sha": "ff1bd724dfafc489b4700bd157824deecdb511cd",
+  "source_commit": "3373a1ba9ad1904a2deab3b8ce715bc86f2b71b2",
+  "notes": "The %include of data_preperation.sas is inlined (same PROC HTTP -> real 25-row excerpt substitution as t001), rebuilding only the three FREQ/SORT outputs this file reads (FreqVCTCount_Desc, FreqPROFCount_Desc, FreqPYCount_Desc). The three titled/footnoted PROC PRINT research-question blocks below are the author's code, unmodified."
+}

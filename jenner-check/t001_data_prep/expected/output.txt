@@ -1,0 +1,9 @@
+
+  Obs          VersionControl  COUNT   PERCENT
+-----  ----------------------  -----  --------
+    1  Git                        13   52.0000
+    2  NA                          9   36.0000
+    3  Mercurial                   1    4.0000
+    4  Team Foundation Server      1    4.0000
+    5  Zip file back-ups           1    4.0000
+

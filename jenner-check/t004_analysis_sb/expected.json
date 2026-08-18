@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T22:02:00Z",
+  "_captured_run_id": "r_fb1a82e6a6774c8f9f34affa9693b002",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables",
+    "NOTE: PROC PRINT completed: 4 observations printed, 3 variables",
+    "NOTE: Option TITLE changed to Research Question: What are the 5 most popular version control tools among the Stack Overflow users?."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

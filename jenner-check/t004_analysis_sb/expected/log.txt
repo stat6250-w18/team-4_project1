@@ -1,0 +1,63 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA StackO_raw
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote StackO_raw (25 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA StackO_analytic_file
+
+
+NOTE: Read 25 rows from StackO_raw.
+NOTE: Wrote StackO_analytic_file (25 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset FreqVCTCount has 5 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqVCTCount
+
+NOTE: Read 5 rows from FreqVCTCount.
+NOTE: Wrote FreqVCTCount_Desc (5 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqPROFCount has 4 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqPROFCount
+
+NOTE: Read 4 rows from FreqPROFCount.
+NOTE: Wrote FreqPROFCount_Desc (4 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqPYCount has 13 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqPYCount
+
+NOTE: Read 13 rows from FreqPYCount.
+NOTE: Wrote FreqPYCount_Desc (13 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What are the 5 most popular version control tools among the Stack Overflow users?.
+NOTE: Option TITLE2 changed to Rationale: This should help identify the most important/in-demand version control tools that programmers make use of and that new programmers should know in order to succeed in their field..
+NOTE: Option FOOTNOTE1 changed to Based on the below output, 5 version control tools have been identified, out of which "git" is used the most..
+NOTE: Option FOOTNOTE2 changed to However, this is perhaps only a randomly selected sample of 3000 respondents out of 64000..
+NOTE: PROC PRINT data=FreqVCTCount_Desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Which professionals contribute more on Stack Overflow?.
+NOTE: Option TITLE2 changed to Rationale: This would help to understand the popularity of Stack Overflow among different professionals. And this information would help stack overflow to know their audience in order to provide relevent advertisements to them..
+NOTE: Option FOOTNOTE1 changed to Based on the below output, profesional developers tops the list, followed by others..
+NOTE: Option FOOTNOTE2 changed to Moreover, there are a lot of "NA" values, which hinders the results of the analysis. And makes it difficult to take right business decisions..
+NOTE: PROC PRINT data=FreqPROFCount_Desc
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: What are the top 5 ranges of years of programming experience for the respondents?.
+NOTE: Option TITLE2 changed to Rationale: This would help stack Overflow to know what is the experience level of its audience. The result will help in posting relevent job opportunities to the right audience..
+NOTE: Option FOOTNOTE1 changed to Based on the below output, professionals with more than 20 years of experience contribute the most on stack overflow..
+NOTE: Option FOOTNOTE2 changed to However, the dataset represents only a small sample of the original data. So results cannot be generalised 100% onto the whole data..
+NOTE: PROC PRINT data=FreqPYCount_Desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

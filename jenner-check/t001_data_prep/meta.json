@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w18-team-4_project1_data_preperation.sas",
+  "source_blob_sha": "3fd0e807b5a7897e841001a3786e44e4c91a8c9f",
+  "source_commit": "3373a1ba9ad1904a2deab3b8ce715bc86f2b71b2",
+  "notes": "Builds the 11-column StackO_analytic_file from the raw survey extract (PROC FORMAT + nodupkey PROC SORT + KEEP/RETAIN DATA step), then runs the full set of PROC FREQ + PROC SORT pairs the three analysis files depend on. The original PROC HTTP fetch of Stack Overflow refined data.xlsx is replaced with a real 25-row excerpt of that same repo file (self-reported survey categories + a synthetic sequential Respondent id, no personal data); everything else is the author's code unmodified. A trailing PROC PRINT of FreqVCTCount_Desc was added so the bundle produces a visible listing."
+}
